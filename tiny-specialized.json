@@ -1,0 +1,1268 @@
+{
+  "minimal_raw": {
+    "correct": 1,
+    "n": 40,
+    "ttft_ms": {
+      "n": 40,
+      "min": 6.1893,
+      "p50": 7.1709,
+      "p95": 9.7233,
+      "p99": 20.73,
+      "max": 20.73,
+      "mean": 7.813
+    },
+    "e2e_ms": {
+      "n": 40,
+      "min": 6.292,
+      "p50": 7.2317,
+      "p95": 9.7729,
+      "p99": 20.7557,
+      "max": 20.7557,
+      "mean": 7.8789
+    },
+    "prefill_ms": {
+      "n": 40,
+      "min": 5.408,
+      "p50": 6.235,
+      "p95": 8.281,
+      "p99": 8.949,
+      "max": 8.949,
+      "mean": 6.5139
+    },
+    "rows": [
+      {
+        "text": "1",
+        "ttft_ms": 8.990084,
+        "e2e_ms": 9.029167,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 7.867,
+        "load_ms": 0.35125,
+        "expected": "4",
+        "input": [
+          3,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 9.866417,
+        "e2e_ms": 9.902125,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 8.949,
+        "load_ms": 0.2605,
+        "expected": "9",
+        "input": [
+          2,
+          7
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 9.123417,
+        "e2e_ms": 9.153208,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 8.281,
+        "load_ms": 0.226792,
+        "expected": "3",
+        "input": [
+          2,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 8.852208,
+        "e2e_ms": 8.88425,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 8.044,
+        "load_ms": 0.2125,
+        "expected": "3",
+        "input": [
+          1,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 8.833042,
+        "e2e_ms": 8.86125,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 7.671,
+        "load_ms": 0.412583,
+        "expected": "4",
+        "input": [
+          0,
+          4
+        ],
+        "exact": false
+      },
+      {
+        "text": "0",
+        "ttft_ms": 8.37375,
+        "e2e_ms": 8.443291,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 7.382,
+        "load_ms": 0.272833,
+        "expected": "7",
+        "input": [
+          7,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 9.72325,
+        "e2e_ms": 9.772875,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 8.846,
+        "load_ms": 0.270083,
+        "expected": "5",
+        "input": [
+          3,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 8.949875,
+        "e2e_ms": 8.979042,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 8.034,
+        "load_ms": 0.267416,
+        "expected": "9",
+        "input": [
+          0,
+          9
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 8.872792,
+        "e2e_ms": 8.968833,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 7.939,
+        "load_ms": 0.26075,
+        "expected": "8",
+        "input": [
+          3,
+          5
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.353833,
+        "e2e_ms": 7.410291,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.411,
+        "load_ms": 0.359958,
+        "expected": "8",
+        "input": [
+          1,
+          7
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.643542,
+        "e2e_ms": 7.734584,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.751,
+        "load_ms": 0.2485,
+        "expected": "5",
+        "input": [
+          4,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.305584,
+        "e2e_ms": 7.41225,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.413,
+        "load_ms": 0.253375,
+        "expected": "7",
+        "input": [
+          2,
+          5
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.150375,
+        "e2e_ms": 7.23175,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.321,
+        "load_ms": 0.2485,
+        "expected": "4",
+        "input": [
+          1,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.195209,
+        "e2e_ms": 7.304417,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.303,
+        "load_ms": 0.246167,
+        "expected": "3",
+        "input": [
+          0,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.189292,
+        "e2e_ms": 6.292042,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.408,
+        "load_ms": 0.242458,
+        "expected": "8",
+        "input": [
+          5,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.277083,
+        "e2e_ms": 7.334208,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.352,
+        "load_ms": 0.308167,
+        "expected": "7",
+        "input": [
+          5,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "0",
+        "ttft_ms": 6.878333,
+        "e2e_ms": 6.949375,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.981,
+        "load_ms": 0.248959,
+        "expected": "1",
+        "input": [
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.600583,
+        "e2e_ms": 6.648333,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.66,
+        "load_ms": 0.256291,
+        "expected": "3",
+        "input": [
+          3,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.41425,
+        "e2e_ms": 6.458334,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.526,
+        "load_ms": 0.241583,
+        "expected": "9",
+        "input": [
+          4,
+          5
+        ],
+        "exact": false
+      },
+      {
+        "text": "0",
+        "ttft_ms": 6.748458,
+        "e2e_ms": 6.8325,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.865,
+        "load_ms": 0.246708,
+        "expected": "0",
+        "input": [
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.560416,
+        "e2e_ms": 6.628333,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.732,
+        "load_ms": 0.26775,
+        "expected": "8",
+        "input": [
+          6,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "0",
+        "ttft_ms": 7.123333,
+        "e2e_ms": 7.2075,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.235,
+        "load_ms": 0.251791,
+        "expected": "2",
+        "input": [
+          2,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.397209,
+        "e2e_ms": 6.447834,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.519,
+        "load_ms": 0.2485,
+        "expected": "7",
+        "input": [
+          4,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.797084,
+        "e2e_ms": 6.858459,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.82,
+        "load_ms": 0.239084,
+        "expected": "9",
+        "input": [
+          8,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.227542,
+        "e2e_ms": 7.302292,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.354,
+        "load_ms": 0.240833,
+        "expected": "6",
+        "input": [
+          6,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.877834,
+        "e2e_ms": 6.950125,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.922,
+        "load_ms": 0.195084,
+        "expected": "9",
+        "input": [
+          3,
+          6
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.290334,
+        "e2e_ms": 6.385625,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.54,
+        "load_ms": 0.241041,
+        "expected": "7",
+        "input": [
+          3,
+          4
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.528708,
+        "e2e_ms": 7.559791,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.186,
+        "load_ms": 0.4145,
+        "expected": "6",
+        "input": [
+          2,
+          4
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.615459,
+        "e2e_ms": 6.69125,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.741,
+        "load_ms": 0.251,
+        "expected": "8",
+        "input": [
+          2,
+          6
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.1635,
+        "e2e_ms": 7.200791,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.815,
+        "load_ms": 0.584125,
+        "expected": "7",
+        "input": [
+          6,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.904,
+        "e2e_ms": 6.989792,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.985,
+        "load_ms": 0.258667,
+        "expected": "8",
+        "input": [
+          7,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.631125,
+        "e2e_ms": 7.713208,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.476,
+        "load_ms": 0.37225,
+        "expected": "5",
+        "input": [
+          5,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.414333,
+        "e2e_ms": 6.488375,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.564,
+        "load_ms": 0.26625,
+        "expected": "6",
+        "input": [
+          4,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.07725,
+        "e2e_ms": 7.177042,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.931,
+        "load_ms": 0.375041,
+        "expected": "9",
+        "input": [
+          6,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.968292,
+        "e2e_ms": 7.040042,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.072,
+        "load_ms": 0.2545,
+        "expected": "5",
+        "input": [
+          1,
+          4
+        ],
+        "exact": false
+      },
+      {
+        "text": "0",
+        "ttft_ms": 7.425,
+        "e2e_ms": 7.534792,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.243,
+        "load_ms": 0.384125,
+        "expected": "9",
+        "input": [
+          9,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "0",
+        "ttft_ms": 6.827458,
+        "e2e_ms": 6.906125,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 5.918,
+        "load_ms": 0.27175,
+        "expected": "8",
+        "input": [
+          8,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 7.170917,
+        "e2e_ms": 7.223,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.092,
+        "load_ms": 0.341458,
+        "expected": "2",
+        "input": [
+          0,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 20.73,
+        "e2e_ms": 20.75575,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 6.35,
+        "load_ms": 0.255583,
+        "expected": "6",
+        "input": [
+          3,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 8.447791,
+        "e2e_ms": 8.493291,
+        "prompt_eval_count": 4,
+        "eval_count": 1,
+        "prefill_ms": 7.056,
+        "load_ms": 0.43275,
+        "expected": "6",
+        "input": [
+          5,
+          1
+        ],
+        "exact": false
+      }
+    ]
+  },
+  "few_shot_raw": {
+    "correct": 22,
+    "n": 40,
+    "ttft_ms": {
+      "n": 40,
+      "min": 4.8096,
+      "p50": 5.4702,
+      "p95": 6.5061,
+      "p99": 7.194,
+      "max": 7.194,
+      "mean": 5.6029
+    },
+    "e2e_ms": {
+      "n": 40,
+      "min": 4.8803,
+      "p50": 5.5466,
+      "p95": 6.5592,
+      "p99": 7.2633,
+      "max": 7.2633,
+      "mean": 5.6812
+    },
+    "prefill_ms": {
+      "n": 40,
+      "min": 4.101,
+      "p50": 4.63,
+      "p95": 5.613,
+      "p99": 6.162,
+      "max": 6.162,
+      "mean": 4.7194
+    },
+    "rows": [
+      {
+        "text": "2",
+        "ttft_ms": 5.620125,
+        "e2e_ms": 5.701209,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.78,
+        "load_ms": 0.285167,
+        "expected": "4",
+        "input": [
+          3,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 5.396584,
+        "e2e_ms": 5.47125,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.513,
+        "load_ms": 0.266708,
+        "expected": "9",
+        "input": [
+          2,
+          7
+        ],
+        "exact": false
+      },
+      {
+        "text": "2",
+        "ttft_ms": 6.385083,
+        "e2e_ms": 6.434666,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.613,
+        "load_ms": 0.244333,
+        "expected": "3",
+        "input": [
+          2,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 6.63525,
+        "e2e_ms": 6.68775,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.544,
+        "load_ms": 0.355667,
+        "expected": "3",
+        "input": [
+          1,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "4",
+        "ttft_ms": 5.207416,
+        "e2e_ms": 5.297166,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.269,
+        "load_ms": 0.279375,
+        "expected": "4",
+        "input": [
+          0,
+          4
+        ],
+        "exact": true
+      },
+      {
+        "text": "7",
+        "ttft_ms": 5.02025,
+        "e2e_ms": 5.102583,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.225,
+        "load_ms": 0.266875,
+        "expected": "7",
+        "input": [
+          7,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "5",
+        "ttft_ms": 5.729291,
+        "e2e_ms": 5.97775,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.648,
+        "load_ms": 0.357083,
+        "expected": "5",
+        "input": [
+          3,
+          2
+        ],
+        "exact": true
+      },
+      {
+        "text": "9",
+        "ttft_ms": 5.057958,
+        "e2e_ms": 5.140208,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.147999,
+        "load_ms": 0.268541,
+        "expected": "9",
+        "input": [
+          0,
+          9
+        ],
+        "exact": true
+      },
+      {
+        "text": "6",
+        "ttft_ms": 5.116875,
+        "e2e_ms": 5.162541,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.175,
+        "load_ms": 0.266375,
+        "expected": "8",
+        "input": [
+          3,
+          5
+        ],
+        "exact": false
+      },
+      {
+        "text": "8",
+        "ttft_ms": 4.899,
+        "e2e_ms": 4.953583,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.119,
+        "load_ms": 0.246917,
+        "expected": "8",
+        "input": [
+          1,
+          7
+        ],
+        "exact": true
+      },
+      {
+        "text": "5",
+        "ttft_ms": 4.809625,
+        "e2e_ms": 4.88025,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.122,
+        "load_ms": 0.192458,
+        "expected": "5",
+        "input": [
+          4,
+          1
+        ],
+        "exact": true
+      },
+      {
+        "text": "6",
+        "ttft_ms": 4.919875,
+        "e2e_ms": 5.026916,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.101,
+        "load_ms": 0.240667,
+        "expected": "7",
+        "input": [
+          2,
+          5
+        ],
+        "exact": false
+      },
+      {
+        "text": "4",
+        "ttft_ms": 4.974917,
+        "e2e_ms": 5.059167,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.127,
+        "load_ms": 0.255333,
+        "expected": "4",
+        "input": [
+          1,
+          3
+        ],
+        "exact": true
+      },
+      {
+        "text": "3",
+        "ttft_ms": 5.547917,
+        "e2e_ms": 5.619167,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.232,
+        "load_ms": 0.237,
+        "expected": "3",
+        "input": [
+          0,
+          3
+        ],
+        "exact": true
+      },
+      {
+        "text": "4",
+        "ttft_ms": 5.084916,
+        "e2e_ms": 5.151541,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.267,
+        "load_ms": 0.245083,
+        "expected": "8",
+        "input": [
+          5,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "5",
+        "ttft_ms": 6.251917,
+        "e2e_ms": 6.305125,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.38,
+        "load_ms": 0.239083,
+        "expected": "7",
+        "input": [
+          5,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 5.873083,
+        "e2e_ms": 5.957208,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.034,
+        "load_ms": 0.242417,
+        "expected": "1",
+        "input": [
+          1,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "3",
+        "ttft_ms": 5.470209,
+        "e2e_ms": 5.546584,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.65,
+        "load_ms": 0.237833,
+        "expected": "3",
+        "input": [
+          3,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "6",
+        "ttft_ms": 5.993792,
+        "e2e_ms": 6.06525,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.624,
+        "load_ms": 0.654667,
+        "expected": "9",
+        "input": [
+          4,
+          5
+        ],
+        "exact": false
+      },
+      {
+        "text": "0",
+        "ttft_ms": 5.226875,
+        "e2e_ms": 5.300958,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.375,
+        "load_ms": 0.249208,
+        "expected": "0",
+        "input": [
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "6",
+        "ttft_ms": 5.047208,
+        "e2e_ms": 5.129292,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.32,
+        "load_ms": 0.237083,
+        "expected": "8",
+        "input": [
+          6,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "2",
+        "ttft_ms": 5.409083,
+        "e2e_ms": 5.53625,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.378,
+        "load_ms": 0.355708,
+        "expected": "2",
+        "input": [
+          2,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "5",
+        "ttft_ms": 4.938167,
+        "e2e_ms": 5.027959,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.187,
+        "load_ms": 0.243292,
+        "expected": "7",
+        "input": [
+          4,
+          3
+        ],
+        "exact": false
+      },
+      {
+        "text": "1",
+        "ttft_ms": 5.176959,
+        "e2e_ms": 5.191042,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.208,
+        "load_ms": 0.248167,
+        "expected": "9",
+        "input": [
+          8,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "6",
+        "ttft_ms": 4.84025,
+        "e2e_ms": 4.939666,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.131999,
+        "load_ms": 0.233458,
+        "expected": "6",
+        "input": [
+          6,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "7",
+        "ttft_ms": 5.16025,
+        "e2e_ms": 5.24,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.206,
+        "load_ms": 0.481084,
+        "expected": "9",
+        "input": [
+          3,
+          6
+        ],
+        "exact": false
+      },
+      {
+        "text": "5",
+        "ttft_ms": 6.417333,
+        "e2e_ms": 6.478042,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.607,
+        "load_ms": 0.242333,
+        "expected": "7",
+        "input": [
+          3,
+          4
+        ],
+        "exact": false
+      },
+      {
+        "text": "5",
+        "ttft_ms": 5.485334,
+        "e2e_ms": 5.564334,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.63,
+        "load_ms": 0.256041,
+        "expected": "6",
+        "input": [
+          2,
+          4
+        ],
+        "exact": false
+      },
+      {
+        "text": "7",
+        "ttft_ms": 5.990666,
+        "e2e_ms": 6.022375,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.211,
+        "load_ms": 0.264875,
+        "expected": "8",
+        "input": [
+          2,
+          6
+        ],
+        "exact": false
+      },
+      {
+        "text": "6",
+        "ttft_ms": 7.193958,
+        "e2e_ms": 7.26325,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 6.162,
+        "load_ms": 0.2605,
+        "expected": "7",
+        "input": [
+          6,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "text": "8",
+        "ttft_ms": 5.769583,
+        "e2e_ms": 5.835833,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.887,
+        "load_ms": 0.249875,
+        "expected": "8",
+        "input": [
+          7,
+          1
+        ],
+        "exact": true
+      },
+      {
+        "text": "5",
+        "ttft_ms": 6.049792,
+        "e2e_ms": 6.115167,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.024,
+        "load_ms": 0.258875,
+        "expected": "5",
+        "input": [
+          5,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "5",
+        "ttft_ms": 5.554458,
+        "e2e_ms": 5.656375,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.775,
+        "load_ms": 0.245667,
+        "expected": "6",
+        "input": [
+          4,
+          2
+        ],
+        "exact": false
+      },
+      {
+        "text": "9",
+        "ttft_ms": 5.372541,
+        "e2e_ms": 5.45575,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.667,
+        "load_ms": 0.233375,
+        "expected": "9",
+        "input": [
+          6,
+          3
+        ],
+        "exact": true
+      },
+      {
+        "text": "5",
+        "ttft_ms": 6.10125,
+        "e2e_ms": 6.158208,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.043,
+        "load_ms": 0.238917,
+        "expected": "5",
+        "input": [
+          1,
+          4
+        ],
+        "exact": true
+      },
+      {
+        "text": "9",
+        "ttft_ms": 5.4115,
+        "e2e_ms": 5.499875,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 4.656,
+        "load_ms": 0.241666,
+        "expected": "9",
+        "input": [
+          9,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "8",
+        "ttft_ms": 6.013667,
+        "e2e_ms": 6.088459,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.168,
+        "load_ms": 0.234959,
+        "expected": "8",
+        "input": [
+          8,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "text": "2",
+        "ttft_ms": 6.158542,
+        "e2e_ms": 6.265667,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.352,
+        "load_ms": 0.233291,
+        "expected": "2",
+        "input": [
+          0,
+          2
+        ],
+        "exact": true
+      },
+      {
+        "text": "6",
+        "ttft_ms": 6.506125,
+        "e2e_ms": 6.55925,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.667,
+        "load_ms": 0.311209,
+        "expected": "6",
+        "input": [
+          3,
+          3
+        ],
+        "exact": true
+      },
+      {
+        "text": "6",
+        "ttft_ms": 6.297584,
+        "e2e_ms": 6.380292,
+        "prompt_eval_count": 22,
+        "eval_count": 1,
+        "prefill_ms": 5.552,
+        "load_ms": 0.234833,
+        "expected": "6",
+        "input": [
+          5,
+          1
+        ],
+        "exact": true
+      }
+    ]
+  }
+}
