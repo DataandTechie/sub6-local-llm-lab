@@ -1,0 +1,22 @@
+name: Local lab checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run offline unit tests
+        run: python -B -m unittest -v
+      - name: Validate benchmark JSON
+        run: python -B -c 'import glob,json; [(print(p),json.load(open(p))) for p in glob.glob("*.json")]'
